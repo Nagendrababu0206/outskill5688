@@ -4,7 +4,7 @@ import warnings
 
 from datetime import datetime
 
-from podcaster.crew import Podcaster
+from config.crew import Podcaster
 
 warnings.filterwarnings("ignore", category=SyntaxWarning, module="pysbd")
 
